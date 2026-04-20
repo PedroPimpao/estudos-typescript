@@ -1,3 +1,4 @@
+
 interface IPerson {
     id: number
     sayMyName(): string

@@ -1,4 +1,4 @@
-interface MathFunc{
+export interface MathFunc{
     (x: number, y: number): number
 }
 
